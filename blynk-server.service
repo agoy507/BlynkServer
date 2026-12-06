@@ -1,0 +1,15 @@
+[Unit]
+Description=Blynk Legacy Local Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=opc
+WorkingDirectory=/home/opc/blynk
+ExecStart=/usr/bin/java -jar /home/opc/blynk/server-0.41.16-java8.jar -dataFolder /home/opc/blynk/data -serverConfig /home/opc/blynk/server.properties -mailConfig /home/opc/blynk/mail.properties
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

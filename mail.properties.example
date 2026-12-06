@@ -1,0 +1,11 @@
+# Blynk mail config - SMTP via server sendiri
+# File terpisah: dibaca lewat flag -mailConfig (BUKAN di server.properties)
+# Salin file ini menjadi mail.properties lalu isi dengan kredensial SMTP yang benar.
+# JANGAN commit mail.properties yang berisi password asli.
+mail.smtp.auth=true
+mail.smtp.starttls.enable=true
+mail.smtp.host=smtp.example.com
+mail.smtp.port=587
+mail.smtp.username=noreply@example.com
+mail.smtp.password=GANTI_DENGAN_PASSWORD_SMTP_ASLI
+mail.smtp.from=noreply@example.com
